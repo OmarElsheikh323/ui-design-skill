@@ -1,0 +1,21 @@
+{
+  "global": {
+    "color": {
+      "bg-main": { "value": "#0b0e14", "type": "color" },
+      "bg-card": { "value": "rgba(18, 24, 38, 0.75)", "type": "color" },
+      "text-primary": { "value": "#f0f6fc", "type": "color" },
+      "text-secondary": { "value": "#8b949e", "type": "color" },
+      "accent-primary": { "value": "#00ff88", "type": "color" },
+      "accent-glow": { "value": "rgba(0, 255, 136, 0.25)", "type": "color" },
+      "accent-cyan": { "value": "#00f0ff", "type": "color" },
+      "accent-red": { "value": "#ff4757", "type": "color" }
+    },
+    "fontFamilies": {
+      "heading": { "value": "Plus Jakarta Sans, Cairo", "type": "fontFamilies" },
+      "body": { "value": "Plus Jakarta Sans, Tajawal", "type": "fontFamilies" },
+      "mono": { "value": "JetBrains Mono", "type": "fontFamilies" }
+    },
+    "borderRadius": { "sm": { "value": "8px" }, "md": { "value": "12px" }, "lg": { "value": "16px" } },
+    "spacing": { "xs": { "value": "4px" }, "sm": { "value": "8px" }, "md": { "value": "16px" }, "lg": { "value": "24px" }, "xl": { "value": "32px" } }
+  }
+}

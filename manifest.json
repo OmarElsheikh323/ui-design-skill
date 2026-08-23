@@ -1,0 +1,20 @@
+{
+  "name": "ui-design-skill",
+  "version": "2.0.0",
+  "displayName": "UI Design Partner & Auditor",
+  "description": "Master Step-by-Step UI/UX Design & Auditing Skill package for AI agents with SVG Logo creation, Favicons, RTL support, and Figma Tokens.",
+  "author": "Antigravity AI",
+  "main": "SKILL.md",
+  "rules": [
+    "GEMINI.md"
+  ],
+  "capabilities": [
+    "step-by-step-workflow",
+    "developer-interview",
+    "svg-logo-generation",
+    "browser-favicon-injection",
+    "arabic-rtl-support",
+    "figma-tokens-export",
+    "prototype-live-launch"
+  ]
+}
